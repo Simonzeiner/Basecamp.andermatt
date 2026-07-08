@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Basecamp Andermatt — Premium mountain lodge & hostel in the heart of the Swiss Alps. Ski-in/ski-out, sauna, whirlpool, communal kitchen. Your adventure starts here." />
+  <meta name="keywords" content="Basecamp Andermatt, mountain lodge, hostel, Switzerland, Swiss Alps, skiing, hiking, freeride, Andermatt accommodation" />
+  <meta property="og:title" content="Basecamp Andermatt — Alpine Mountain Lodge & Hostel" />
+  <meta property="og:description" content="Your basecamp in the Swiss Alps. Ski-in/ski-out, sauna, outdoor whirlpool & epic mountain views." />
+  <meta property="og:image" content="https://www.basecamp-andermatt.com/sites/default/files/images/startseite/basecamp-andermatt-berghütte-schweiz.jpg" />
+  <meta property="og:url" content="https://www.basecamp-andermatt.com" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <title>Basecamp Andermatt — Alpine Mountain Lodge & Hostel</title>
+
+  <!-- Preconnect for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="https://www.basecamp-andermatt.com/sites/all/themes/basecamp/favicon.ico" />
+</head>
+<body>
+
+  <!-- ============================
+       NAVIGATION
+  ============================ -->
+  <header class="navbar" id="navbar">
+    <nav class="nav-container">
+      <a href="#home" class="nav-logo" aria-label="Basecamp Andermatt Home">
+        <img src="https://www.basecamp-andermatt.com/sites/default/files/images/elements/logo-basecamp-andermatt-schweiz.png" alt="Basecamp Andermatt" class="logo-img" />
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#lodge" class="nav-link">The Lodge</a></li>
+        <li><a href="#rooms" class="nav-link">Rooms</a></li>
+        <li><a href="#amenities" class="nav-link">Amenities</a></li>
+        <li><a href="#activities" class="nav-link">Activities</a></li>
+        <li><a href="#location" class="nav-link">Location</a></li>
+        <li><a href="#prices" class="nav-link">Prices</a></li>
+        <li><a href="#booking" class="nav-link nav-link--cta">Book Now</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#booking" class="btn btn--primary btn--sm nav-book-btn">Book Now</a>
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobile-menu">
+      <ul class="mobile-nav-links">
+        <li><a href="#lodge" class="mobile-nav-link">The Lodge</a></li>
+        <li><a href="#rooms" class="mobile-nav-link">Rooms</a></li>
+        <li><a href="#amenities" class="mobile-nav-link">Amenities</a></li>
+        <li><a href="#activities" class="mobile-nav-link">Activities</a></li>
+        <li><a href="#location" class="mobile-nav-link">Location</a></li>
+        <li><a href="#prices" class="mobile-nav-link">Prices</a></li>
+        <li><a href="#booking" class="mobile-nav-link mobile-nav-link--cta">Book Now</a></li>
+      </ul>
+      <div class="mobile-menu-socials">
+        <a href="https://www.instagram.com/basecampandermatt/" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        </a>
+        <a href="https://www.facebook.com/basecamp.andermatt" target="_blank" rel="noopener" aria-label="Facebook">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        </a>
+        <a href="https://www.youtube.com/channel/UCNNb6xqtozcsoFKU4kEaXaQ" target="_blank" rel="noopener" aria-label="YouTube">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Sticky Book Now bar -->
+  <div class="sticky-cta" id="sticky-cta">
+    <span>Ready for your Alpine Adventure?</span>
+    <a href="#booking" class="btn btn--primary btn--sm">Book Your Stay</a>
+  </div>
+
+  <!-- ============================
+       HERO
+  ============================ -->
+  <section id="home" class="hero">
+    <div class="hero-bg">
+      <img src="https://www.basecamp-andermatt.com/sites/default/files/images/startseite/basecamp-andermatt-bergh%C3%BCtte-schweiz.jpg"
+           alt="Basecamp Andermatt alpine lodge in the Swiss Alps"
+           class="hero-img"
+           fetchpriority="high" />
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-badge reveal">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+        Andermatt · Swiss Alps · 1444 m
+      </div>
+      <h1 class="hero-title reveal reveal--delay-1">
+        Your Alpine<br /><em>Basecamp</em>
+      </h1>
+      <p class="hero-subtitle reveal reveal--delay-2">
+        A premium mountain lodge for skiers, freeriders &amp; mountain bikers.<br />
+        Ski-in / ski-out · Sauna · Outdoor Whirlpool · Panoramic Views
+      </p>
+      <div class="hero-ctas reveal reveal--delay-3">
+        <a href="#booking" class="btn btn--primary btn--lg">Book Your Stay</a>
+        <a href="#lodge" class="btn btn--ghost btn--lg">Discover the Lodge</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+
+    <!-- Hero stats bar -->
+    <div class="hero-stats reveal reveal--delay-3">
+      <div class="stat-item">
+        <span class="stat-number" data-target="1444">0</span><span class="stat-unit">m</span>
+        <span class="stat-label">Altitude</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-number" data-target="200">0</span><span class="stat-unit">+</span>
+        <span class="stat-label">km Pistes</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-number" data-target="4">0</span><span class="stat-unit">★</span>
+        <span class="stat-label">Rating</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-number" data-target="2">0</span><span class="stat-unit">min</span>
+        <span class="stat-label">To Slopes</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       THE LODGE
+  ============================ -->
+  <section id="lodge" class="section">
+    <div class="container">
+      <div class="lodge-grid">
+        <div class="lodge-text reveal">
+          <span class="section-label">The Mountain Lodge</span>
+          <h2 class="section-title">Where the Mountains<br /><em>Feel Like Home</em></h2>
+          <p class="body-text">
+            Basecamp Andermatt is not your ordinary hostel. Perched at 1,444 metres above sea level, directly above the village of Andermatt, our eco-lodge offers ski-in/ski-out access to one of Switzerland's most dramatic alpine arenas.
+          </p>
+          <p class="body-text">
+            Whether you come for the legendary Urseren Valley powder, the epic mountain bike trails, or simply the crisp alpine air — Basecamp is your launchpad. Our communal atmosphere brings together outdoor enthusiasts from around the world, creating lifelong memories around the fireplace after epic days in the mountains.
+          </p>
+          <ul class="lodge-features">
+            <li>
+              <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+              Fully self-catering lodge with communal kitchen
+            </li>
+            <li>
+              <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
+              Ski-in / Ski-out access to Nätschen slopes
+            </li>
+            <li>
+              <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+              Breathtaking panoramic mountain views
+            </li>
+            <li>
+              <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+              International community of mountain enthusiasts
+            </li>
+          </ul>
+          <a href="#booking" class="btn btn--primary">Reserve Your Spot</a>
+        </div>
+
+        <div class="lodge-images reveal reveal--delay-1">
+          <div class="lodge-img-main">
+            <img src="https://www.basecamp-andermatt.com/sites/default/files/styles/large/public/images/unterkunft/basecamp-andermatt-bergh%C3%BCtte-aussen-winter.jpg"
+                 alt="Basecamp Andermatt lodge exterior in winter" loading="lazy" />
+          </div>
+          <div class="lodge-img-grid">
+            <img src="https://www.basecamp-andermatt.com/sites/default/files/styles/medium/public/images/unterkunft/basecamp-andermatt-bergh%C3%BCtte-innen-kamin.jpg"
+                 alt="Cozy fireplace lounge at Basecamp Andermatt" loading="lazy" />
+            <img src="https://www.basecamp-andermatt.com/sites/default/files/styles/medium/public/images/unterkunft/basecamp-andermatt-bergh%C3%BCtte-innen-kueche.jpg"
+                 alt="Communal kitchen at Basecamp Andermatt" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       ROOMS
+  ============================ -->
+  <section id="rooms" class="section section--dark">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Accommodation</span>
+        <h2 class="section-title">Choose Your<br /><em>Perfect Space</em></h2>
+        <p class="section-subtitle">From solo adventurers to groups — we have the right setup for every mountain mission.</p>
+      </div>
+
+      <div class="rooms-grid">
+        <!-- Room Card 1 -->
+        <article class="room-card reveal">
+          <div class="room-card__img">
+            <img src="https://www.basecamp-andermatt.com/sites/default/files/styles/large/public/images/unterkunft/basecamp-andermatt-bergh%C3%BCtte-zimmer.jpg"
+                 alt="Dorm room at Basecamp Andermatt" loading="lazy" />
+            <div class="room-card__badge">Most Popular</div>
+          </div>
+          <div class="room-card__body">
+            <h3 class="room-card__title">Shared Dormitory</h3>
+            <p class="room-card__desc">Our comfortable shared rooms sleep 4–8 guests. Perfect for solo travellers and small groups looking to meet fellow adventurers.</p>
+            <ul class="room-card__features">
+              <li>Individual beds with lockers</li>
+              <li>Shared bathrooms</li>
+              <li>Communal lounge access</li>
+              <li>Free WiFi</li>
+            </ul>
+            <div class="room-card__footer">
+              <div class="room-card__price">From <strong>CHF 45</strong> / night</div>
+              <a href="#booking" class="btn btn--outline btn--sm">Book</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Room Card 2 -->
+        <article class="room-card reveal reveal--delay-1">
+          <div class="room-card__img">
+            <img src="https://www.basecamp-andermatt.com/sites/default/files/styles/large/public/images/unterkunft/basecamp-andermatt-bergh%C3%BCtte-privatzimmer.jpg"
+                 alt="Private room at Basecamp Andermatt" loading="lazy" />
+          </div>
+          <div class="room-card__body">
+            <h3 class="room-card__title">Private Room</h3>
+            <p class="room-card__desc">Your own space with all the benefits of the communal lodge. Ideal for couples or those who prefer a little extra privacy.</p>
+            <ul class="room-card__features">
+              <li>Private double or twin beds</li>
+              <li>Shared bathrooms nearby</li>
+              <li>Full lodge access</li>
+              <li>Free WiFi</li>
+            </ul>
+            <div class="room-card__footer">
+              <div class="room-card__price">From <strong>CHF 120</strong> / night</div>
+              <a href="#booking" class="btn btn--outline btn--sm">Book</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Room Card 3 -->
+        <article class="room-card reveal reveal--delay-2">
+          <div class="room-card__img">
+            <img src="https://www.basecamp-andermatt.com/sites/default/files/styles/large/public/images/unterkunft/basecamp-andermatt-bergh%C3%BCtte-gruppenraum.jpg"
+                 alt="Group booking at Basecamp Andermatt" loading="lazy" />
+            <div class="room-card__badge room-card__badge--gold">Best Value</div>
+          </div>
+          <div class="room-card__body">
+            <h3 class="room-card__title">Entire Lodge</h3>
+            <p class="room-card__desc">Book the whole Basecamp exclusively for your group. Ski clubs, corporate retreats, school trips — make it unforgettable.</p>
+            <ul class="room-card__features">
+              <li>Exclusive lodge rental</li>
+              <li>All rooms + communal areas</li>
+              <li>Personalised group service</li>
+              <li>Special group pricing</li>
+            </ul>
+            <div class="room-card__footer">
+              <div class="room-card__price">Group <strong>rate on request</strong></div>
+              <a href="#booking" class="btn btn--outline btn--sm">Inquire</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="rooms-note reveal">All accommodations require a minimum stay of 2 nights. We recommend booking in advance — especially during peak season and weekends.</p>
+    </div>
+  </section>
+
+  <!-- ============================
+       AMENITIES
+  ============================ -->
+  <section id="amenities" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Facilities</span>
+        <h2 class="section-title">Everything You Need<br /><em>After a Big Day</em></h2>
+      </div>
+
+      <div class="amenities-grid">
+        <div class="amenity-card reveal">
+          <div class="amenity-icon">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="8" y="28" width="48" height="28" rx="4"/>
+              <path d="M20 28V20a12 12 0 0 1 24 0v8"/>
+              <circle cx="32" cy="42" r="4"/>
+            </svg>
+          </div>
+          <h3>Finnish Sauna</h3>
+          <p>Unwind in our authentic Finnish sauna after a day on the slopes. The perfect way to soothe tired muscles.</p>
+        </div>
+
+        <div class="amenity-card reveal reveal--delay-1">
+          <div class="amenity-icon">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="32" cy="32" r="20"/>
+              <path d="M32 12 Q40 24 32 32 Q24 40 32 52"/>
+              <path d="M12 32 Q24 24 32 32 Q40 40 52 32"/>
+            </svg>
+          </div>
+          <h3>Outdoor Whirlpool</h3>
+          <p>Soak in our outdoor hot tub with panoramic views of the mountains — even in winter. Pure alpine bliss.</p>
+        </div>
+
+        <div class="amenity-card reveal reveal--delay-2">
+          <div class="amenity-icon">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M8 52 L8 20 Q8 16 12 16 L52 16 Q56 16 56 20 L56 52"/>
+              <path d="M4 52 L60 52"/>
+              <path d="M24 36 L24 52"/>
+              <path d="M40 36 L40 52"/>
+              <path d="M16 28 Q32 20 48 28"/>
+            </svg>
+          </div>
+          <h3>Communal Kitchen</h3>
+          <p>Fully equipped self-catering kitchen. Cook your own meals, share recipes and stories with fellow guests.</p>
+        </div>
+
+        <div class="amenity-card reveal">
+          <div class="amenity-icon">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 52 L12 20 L32 8 L52 20 L52 52"/>
+              <rect x="24" y="36" width="16" height="16"/>
+              <path d="M8 52 L56 52"/>
+              <circle cx="32" cy="28" r="4"/>
+            </svg>
+          </div>
+          <h3>Lounge & Fireplace</h3>
+          <p>Gather around the fireplace in our cozy communal lounge. Share stories, plan routes, and make friends for life.</p>
+        </div>
+
+        <div class="amenity-card reveal reveal--delay-1">
+          <div class="amenity-icon">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M16 48 L16 24 Q16 20 20 20 L44 20 Q48 20 48 24 L48 48"/>
+              <path d="M8 48 L56 48"/>
+              <path d="M24 32 L40 32"/>
+              <path d="M24 38 L36 38"/>
+              <path d="M28 20 L28 12 L36 12 L36 20"/>
+            </svg>
+          </div>
+          <h3>Ski & Bike Storage</h3>
+          <p>Secure, heated storage for your skis, snowboards, and mountain bikes. Arrive and be out on the mountain in minutes.</p>
+        </div>
+
+        <div class="amenity-card reveal reveal--delay-2">
+          <div class="amenity-icon">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="12" y="16" width="40" height="32" rx="4"/>
+              <path d="M24 48 L24 56 M40 48 L40 56"/>
+              <path d="M16 56 L48 56"/>
+              <path d="M22 28 L28 34 L38 22"/>
+            </svg>
+          </div>
+          <h3>Free WiFi</h3>
+          <p>Stay connected with fast, reliable Wi-Fi throughout the lodge — for sharing your epic adventure photos.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       ACTIVITIES
+  ============================ -->
+  <section id="activities" class="section section--activities">
+    <div class="activities-bg">
+      <img src="https://www.basecamp-andermatt.com/sites/default/files/styles/large/public/images/aktivitaeten/basecamp-andermatt-skigebiet-andermatt-schnee-winter.jpg"
+           alt="Ski slopes in Andermatt Switzerland" class="activities-bg-img activities-bg-img--winter" />
+      <img src="https://www.basecamp-andermatt.com/sites/default/files/styles/large/public/images/aktivitaeten/basecamp-andermatt-andermatt-sommer-wandern.jpg"
+           alt="Hiking trails around Andermatt in summer" class="activities-bg-img activities-bg-img--summer" />
+      <div class="activities-overlay"></div>
+    </div>
+
+    <div class="container activities-content">
+      <div class="section-header reveal" style="color:var(--color-white)">
+        <span class="section-label">Year-Round Adventure</span>
+        <h2 class="section-title" style="color:var(--color-white)">Andermatt in<br /><em>Every Season</em></h2>
+      </div>
+
+      <!-- Season Toggle -->
+      <div class="season-toggle reveal">
+        <button class="season-btn season-btn--active" id="btn-winter" data-season="winter" aria-pressed="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="2" x2="12" y2="22"/><path d="m17 7-5-5-5 5"/><path d="m17 17-5 5-5-5"/><line x1="2" y1="12" x2="22" y2="12"/><path d="m7 7-5 5 5 5"/><path d="m17 7 5 5-5 5"/></svg>
+          Winter
+        </button>
+        <button class="season-btn" id="btn-summer" data-season="summer" aria-pressed="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          Summer
+        </button>
+      </div>
+
+      <!-- Winter Activities -->
+      <div class="activities-panel activities-panel--winter" id="panel-winter">
+        <div class="activities-list">
+          <div class="activity-item reveal">
+            <div class="activity-number">01</div>
+            <div class="activity-body">
+              <h3>Skiing & Freeriding</h3>
+              <p>Access 180+ km of pistes across SkiArena Andermatt-Sedrun-Disentis. Legendary off-piste terrain for freeriders of all levels.</p>
+            </div>
+          </div>
+          <div class="activity-item reveal reveal--delay-1">
+            <div class="activity-number">02</div>
+            <div class="activity-body">
+              <h3>Ski Touring</h3>
+              <p>The Urseren Valley is a paradise for ski tourers. Untouched powder, dramatic ridgelines and the silence of the high alpine.</p>
+            </div>
+          </div>
+          <div class="activity-item reveal reveal--delay-2">
+            <div class="activity-number">03</div>
+            <div class="activity-body">
+              <h3>Snowshoeing & Winter Hiking</h3>
+              <p>Explore the winter landscape on snowshoes or groomed hiking trails with breathtaking views.</p>
+            </div>
+          </div>
+          <div class="activity-item reveal">
+            <div class="activity-number">04</div>
+            <div class="activity-body">
+              <h3>Sledding & Ice Skating</h3>
+              <p>Family-friendly fun with natural toboggan runs and the village ice rink in Andermatt.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Summer Activities -->
+      <div class="activities-panel activities-panel--summer" id="panel-summer" style="display:none">
+        <div class="activities-list">
+          <div class="activity-item reveal">
+            <div class="activity-number">01</div>
+            <div class="activity-body">
+              <h3>Mountain Biking</h3>
+              <p>Epic singletrack trails, legendary mountain passes (Furka, Gotthard, Oberalp) and a world-class bike park await MTB enthusiasts.</p>
+            </div>
+          </div>
+          <div class="activity-item reveal reveal--delay-1">
+            <div class="activity-number">02</div>
+            <div class="activity-body">
+              <h3>Hiking & Trail Running</h3>
+              <p>Hundreds of kilometres of marked trails ranging from gentle valley walks to challenging alpine ridge routes.</p>
+            </div>
+          </div>
+          <div class="activity-item reveal reveal--delay-2">
+            <div class="activity-number">03</div>
+            <div class="activity-body">
+              <h3>Via Ferrata & Climbing</h3>
+              <p>Test your nerve on the Andermatt via ferrata routes and rock faces dotted across the Urseren Valley.</p>
+            </div>
+          </div>
+          <div class="activity-item reveal">
+            <div class="activity-number">04</div>
+            <div class="activity-body">
+              <h3>Mountain Passes & Cycling</h3>
+              <p>Cycle over iconic passes including the Furka (where a James Bond scene was filmed) and the historic Gotthard pass road.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       TESTIMONIALS
+  ============================ -->
+  <section class="section section--testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Guest Reviews</span>
+        <h2 class="section-title">What Our Guests<br /><em>Are Saying</em></h2>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">★★★★★</div>
+          <blockquote>"Absolutely loved Basecamp Andermatt. The location is unbeatable — ski-in ski-out with views that'll blow your mind. The sauna after a day of powder is heaven. Can't wait to come back!"</blockquote>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">JK</div>
+            <div>
+              <strong>James K.</strong>
+              <span>Freerider from the UK</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal reveal--delay-1">
+          <div class="testimonial-stars">★★★★★</div>
+          <blockquote>"We booked the whole lodge for our ski club of 20 people. The communal kitchen, the lounge, the whirlpool — everything was perfect. The team was super responsive and helpful. Highly recommend!"</blockquote>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">MH</div>
+            <div>
+              <strong>Marta H.</strong>
+              <span>Group booking, Poland</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal reveal--delay-2">
+          <div class="testimonial-stars">★★★★★</div>
+          <blockquote>"Perfect basecamp for mountain biking in summer. The Furka Pass loop from the door is legendary. Great communal atmosphere, met amazing people from all over. The outdoor whirlpool with mountain views is special."</blockquote>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">TP</div>
+            <div>
+              <strong>Thomas P.</strong>
+              <span>Mountain biker, Germany</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       LOCATION
+  ============================ -->
+  <section id="location" class="section section--dark">
+    <div class="container">
+      <div class="location-grid">
+        <div class="location-text reveal">
+          <span class="section-label">How to Find Us</span>
+          <h2 class="section-title">Andermatt,<br /><em>Switzerland</em></h2>
+          <p class="body-text">
+            Basecamp Andermatt is located at Rüttistrasse 6, above the village of Andermatt in the heart of the Swiss Alps. The lodge is approximately 150 metres from the nearest road — a short, scenic walk.
+          </p>
+
+          <div class="location-details">
+            <div class="location-detail">
+              <svg class="location-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <div>
+                <strong>Address</strong>
+                <span>Rüttistrasse 6, 6490 Andermatt, Switzerland</span>
+              </div>
+            </div>
+            <div class="location-detail">
+              <svg class="location-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              <div>
+                <strong>Email</strong>
+                <span><a href="mailto:info@basecamp-andermatt.com">info@basecamp-andermatt.com</a></span>
+              </div>
+            </div>
+            <div class="location-detail">
+              <svg class="location-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+              <div>
+                <strong>By Train</strong>
+                <span>Andermatt Station — 5 min by taxi/bus, 20 min on foot uphill</span>
+              </div>
+            </div>
+            <div class="location-detail">
+              <svg class="location-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+              <div>
+                <strong>By Car</strong>
+                <span>Parking available at the Nätschen gondola. Short walk to the lodge.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="location-map reveal reveal--delay-1">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2742.8167988!2d8.5985!3d46.6390!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x478527e6b0ca8fc1%3A0x35d9b72a54a2c889!2sBasecamp%20Andermatt!5e0!3m2!1sen!2sch!4v1"
+            width="100%"
+            height="400"
+            style="border:0;border-radius:12px;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Map showing Basecamp Andermatt location">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       PRICES
+  ============================ -->
+  <section id="prices" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Transparent Pricing</span>
+        <h2 class="section-title">Fair Rates for<br /><em>Every Adventure</em></h2>
+        <p class="section-subtitle">Our prices are honest and transparent. Long-stay discounts available — the longer you explore, the more you save.</p>
+      </div>
+
+      <div class="pricing-grid">
+        <div class="pricing-card reveal">
+          <div class="pricing-card__header">
+            <h3>Dorm Bed</h3>
+            <div class="pricing-price">
+              <span class="price-amount">CHF 45</span>
+              <span class="price-period">/ person / night</span>
+            </div>
+          </div>
+          <ul class="pricing-features">
+            <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Bed in shared dorm (4–8 beds)</li>
+            <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Locker for valuables</li>
+            <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Shared kitchen access</li>
+            <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Sauna & whirlpool access</li>
+            <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Free WiFi</li>
+            <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Ski / bike storage</li>
+          </ul>
+          <a href="#booking" class="btn btn--outline btn--full">Book Dorm</a>
+        </div>
+
+        <div class="pricing-card pricing-card--featured reveal reveal--delay-1">
+          <div class="pricing-card__badge">Best Value</div>
+          <div class="pricing-card__header">
+            <h3>Private Room</h3>
+            <div class="pricing-price">
+              <span class="price-amount">CHF 120</span>
+              <span class="price-period">/ room / night</span>
+            </div>
+          </div>
+          <ul class="pricing-features">
+            <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Private double or twin room</li>
+            <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Shared bathroom</li>
+            <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Shared kitchen access</li>
+            <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Sauna & whirlpool access</li>
+            <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Free WiFi</li>
+            <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Ski / bike storage</li>
+          </ul>
+          <a href="#booking" class="btn btn--primary btn--full">Book Private Room</a>
+        </div>
+
+        <div class="pricing-card reveal reveal--delay-2">
+          <div class="pricing-card__header">
+            <h3>Entire Lodge</h3>
+            <div class="pricing-price">
+              <span class="price-amount">On Request</span>
+              <span class="price-period">for groups</span>
+            </div>
+          </div>
+          <ul class="pricing-features">
+            <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Exclusive lodge rental</li>
+            <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>All rooms + common areas</li>
+            <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Private kitchen access</li>
+            <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Sauna & whirlpool access</li>
+            <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Custom group arrangements</li>
+            <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Long-stay discounts</li>
+          </ul>
+          <a href="#booking" class="btn btn--outline btn--full">Request Quote</a>
+        </div>
+      </div>
+
+      <div class="pricing-note reveal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        <p>Minimum stay of <strong>2 nights</strong> required. Longer stays receive special discounts — contact us directly. Booking via email only. We respond within 24 hours.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       BOOKING
+  ============================ -->
+  <section id="booking" class="section section--booking">
+    <div class="booking-bg">
+      <img src="https://www.basecamp-andermatt.com/sites/default/files/styles/large/public/images/unterkunft/basecamp-andermatt-bergh%C3%BCtte-aussen-sommer.jpg"
+           alt="Basecamp Andermatt lodge exterior in summer" class="booking-bg-img" loading="lazy" />
+      <div class="booking-overlay"></div>
+    </div>
+
+    <div class="container booking-content">
+      <div class="booking-grid">
+        <div class="booking-info reveal">
+          <span class="section-label" style="color:rgba(255,255,255,0.7)">Reservations</span>
+          <h2 class="section-title" style="color:var(--color-white)">Ready to Escape<br /><em>to the Mountains?</em></h2>
+          <p style="color:rgba(255,255,255,0.85); margin-bottom:2rem; line-height:1.7;">
+            Send us your booking inquiry and we'll confirm availability within 24 hours. Please include your exact arrival and departure dates, number of guests, and preferred accommodation type.
+          </p>
+          <div class="booking-facts">
+            <div class="booking-fact">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.07 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3 1.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.09 8.91c1.124 2.195 2.805 4.025 4.91 5.09l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 20 15z"/></svg>
+              Inquiry only by email
+            </div>
+            <div class="booking-fact">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              Reply within 24 hours
+            </div>
+            <div class="booking-fact">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              Minimum 2 nights
+            </div>
+          </div>
+        </div>
+
+        <div class="booking-form-wrap reveal reveal--delay-1">
+          <form class="booking-form" id="booking-form" action="mailto:info@basecamp-andermatt.com" method="post" enctype="text/plain">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" name="name" required placeholder="Your name" autocomplete="name" />
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" required placeholder="your@email.com" autocomplete="email" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="checkin">Check-in Date *</label>
+                <input type="date" id="checkin" name="checkin" required />
+              </div>
+              <div class="form-group">
+                <label for="checkout">Check-out Date *</label>
+                <input type="date" id="checkout" name="checkout" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="guests">Number of Guests *</label>
+                <select id="guests" name="guests" required>
+                  <option value="">Select guests</option>
+                  <option value="1">1 person</option>
+                  <option value="2">2 persons</option>
+                  <option value="3">3 persons</option>
+                  <option value="4">4 persons</option>
+                  <option value="5">5 persons</option>
+                  <option value="6+">6+ persons</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="room-type">Room Type *</label>
+                <select id="room-type" name="room-type" required>
+                  <option value="">Select type</option>
+                  <option value="dorm">Dorm bed</option>
+                  <option value="private">Private room</option>
+                  <option value="lodge">Entire lodge</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="message">Message / Special Requests</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell us about your trip, any special requirements, or questions..."></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full btn--lg" id="submit-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              Send Booking Inquiry
+            </button>
+            <p class="form-note">We'll reply within 24 hours. Booking confirmed only after email confirmation.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       FOOTER
+  ============================ -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home">
+          <img src="https://www.basecamp-andermatt.com/sites/default/files/images/elements/logo-basecamp-andermatt-schweiz.png"
+               alt="Basecamp Andermatt" class="footer-logo" />
+        </a>
+        <p>Your premium alpine basecamp in the heart of the Swiss Alps. Ski-in/ski-out. All seasons.</p>
+        <div class="footer-socials">
+          <a href="https://www.instagram.com/basecampandermatt/" target="_blank" rel="noopener" aria-label="Follow on Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+          <a href="https://www.facebook.com/basecamp.andermatt" target="_blank" rel="noopener" aria-label="Follow on Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+          <a href="https://www.youtube.com/channel/UCNNb6xqtozcsoFKU4kEaXaQ" target="_blank" rel="noopener" aria-label="Watch on YouTube">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#lodge">The Lodge</a></li>
+          <li><a href="#rooms">Rooms & Beds</a></li>
+          <li><a href="#amenities">Amenities</a></li>
+          <li><a href="#activities">Activities</a></li>
+          <li><a href="#prices">Prices</a></li>
+          <li><a href="#booking">Book Now</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>Explore Andermatt</h4>
+        <ul>
+          <li><a href="https://www.andermatt-swissalps.ch" target="_blank" rel="noopener">Andermatt Swiss Alps</a></li>
+          <li><a href="https://www.andermatt-sedrun.ch" target="_blank" rel="noopener">SkiArena Andermatt</a></li>
+          <li><a href="https://www.myswitzerland.com" target="_blank" rel="noopener">Switzerland Tourism</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <address>
+          <p>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Rüttistrasse 6<br />6490 Andermatt<br />Switzerland
+          </p>
+          <p>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            <a href="mailto:info@basecamp-andermatt.com">info@basecamp-andermatt.com</a>
+          </p>
+        </address>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; <span id="year"></span> Basecamp Andermatt. All rights reserved.</p>
+        <p class="footer-legal">
+          <a href="https://www.basecamp-andermatt.com/en/legal-notice" target="_blank" rel="noopener">Legal Notice</a> ·
+          <a href="https://www.basecamp-andermatt.com/en/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

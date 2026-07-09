@@ -1,50 +1,38 @@
-# Basecamp Andermatt — Official Website
+# Basecamp Andermatt
 
-A completely redesigned, premium alpine lodge website for [Basecamp Andermatt](https://www.basecamp-andermatt.com), built from scratch with modern web standards.
+German-first bilingual website for the Basecamp Andermatt Eco Lodge at 1508 m in the Swiss Alps.
 
-## 🏔️ About
+## Features
 
-Basecamp Andermatt is an eco-lodge and hostel at 1,444m in the Swiss Alps, offering ski-in/ski-out access, sauna, outdoor whirlpool, and a communal atmosphere for hikers, skiers, freeriders, and mountain bikers.
+- Responsive German and English pages
+- Local, optimized Basecamp photography
+- Room, pricing, activity, arrival, gallery, FAQ, and inquiry sections
+- Date and minimum-stay validation with a pre-filled email inquiry
+- Keyboard-accessible navigation, season tabs, lightbox, and reduced-motion support
+- Canonical links, hreflang, Open Graph, sitemap, robots, and LodgingBusiness JSON-LD
+- No framework, build step, third-party script, or runtime dependency
 
-## ✨ Design Highlights
+## Structure
 
-- **Premium alpine aesthetic** — dark navy + glacier blue + warm amber palette
-- **Full-screen hero** with parallax effect and animated counters
-- **Glassmorphism navigation** that transitions on scroll
-- **Season toggle** — instantly switch between Winter & Summer activity content
-- **Scroll-triggered animations** using IntersectionObserver (no library required)
-- **Booking form** with validation that opens a pre-filled email
-- **Fully responsive** — optimised for mobile, tablet, and desktop
-
-## 🛠️ Tech Stack
-
-- Pure HTML5 / CSS3 / Vanilla JavaScript
-- Zero dependencies — no frameworks, no bundler
-- CSS custom properties design system
-- Google Fonts: Playfair Display + Inter
-
-## 📁 Structure
-
-```
-basecamp-andermatt/
-├── index.html         Single-page application with all sections
-├── css/
-│   └── style.css      Complete design system & styles
-└── js/
-    └── main.js        All interactions and animations
+```text
+.
+|-- index.html
+|-- en/index.html
+|-- assets/images/
+|-- css/style.css
+|-- js/main.js
+|-- robots.txt
+`-- sitemap.xml
 ```
 
-## 🚀 Getting Started
+## Local preview
 
-Open `index.html` in any modern browser — no build step required.
-
-For local development with a dev server:
 ```bash
-npx serve .
+python3 -m http.server 4173
 ```
 
-## 🔗 Links
+Open `http://localhost:4173/`.
 
-- [Website](https://www.basecamp-andermatt.com)
-- [Instagram](https://www.instagram.com/basecampandermatt/)
-- [Facebook](https://www.facebook.com/basecamp.andermatt)
+## Deployment
+
+The production metadata targets [basecamp-andermatt.com](https://www.basecamp-andermatt.com/). Deploy the repository root as a static site and point the domain to the selected hosting provider.

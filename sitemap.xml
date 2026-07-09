@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://www.basecamp-andermatt.com/</loc>
+    <xhtml:link rel="alternate" hreflang="de-CH" href="https://www.basecamp-andermatt.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.basecamp-andermatt.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.basecamp-andermatt.com/"/>
+  </url>
+  <url>
+    <loc>https://www.basecamp-andermatt.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="de-CH" href="https://www.basecamp-andermatt.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.basecamp-andermatt.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.basecamp-andermatt.com/"/>
+  </url>
+</urlset>
